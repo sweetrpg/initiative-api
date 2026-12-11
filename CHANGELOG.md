@@ -1,4 +1,11 @@
 
+## 0.15.1 - 2026-12-11
+
+### Documentation
+- Add the feature work checkpoint pointer
+
+
+
 ## 0.15.0 - 2026-11-22
 
 ### Added
