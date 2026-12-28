@@ -2,9 +2,10 @@
 
 ## Checkpoint
 
-<!-- Required for feature work. Repeat the issue's answers or link to them.
-https://github.com/sweetrpg/platform/blob/master/docs/openspec.md#feature-work-checkpoint -->
+<!-- Feature work only; delete this section for fixes and docs. Answer each line, or link the issue
+that already does. For "not needed", give the reason. If you're not sure, leave a line blank and
+we'll work it out with you. -->
 
-- OpenSpec:
-- ADR:
+- OpenSpec (written proposal for a larger change):
+- ADR (architecture decision record):
 - Issues:
